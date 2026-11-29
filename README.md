@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Ashuprajapati16/Leetcode/tree/master/0069-sqrtx) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Ashuprajapati16/Leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Ashuprajapati16/Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Greedy
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Ashuprajapati16/Leetcode/tree/master/0069-sqrtx) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ashuprajapati16/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## String
 |  |
@@ -56,4 +58,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/Ashuprajapati16/Leetcode/tree/master/0324-wiggle-sort-ii) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Ashuprajapati16/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
