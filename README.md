@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/Ashuprajapati16/Leetcode/tree/master/0324-wiggle-sort-ii) |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/Ashuprajapati16/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0624-maximum-distance-in-arrays](https://github.com/Ashuprajapati16/Leetcode/tree/master/0624-maximum-distance-in-arrays) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Ashuprajapati16/Leetcode/tree/master/0757-set-intersection-size-at-least-two) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Ashuprajapati16/Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Ashuprajapati16/Leetcode/tree/master/0015-3sum) |
 | [0228-summary-ranges](https://github.com/Ashuprajapati16/Leetcode/tree/master/0228-summary-ranges) |
 | [0324-wiggle-sort-ii](https://github.com/Ashuprajapati16/Leetcode/tree/master/0324-wiggle-sort-ii) |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/Ashuprajapati16/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0624-maximum-distance-in-arrays](https://github.com/Ashuprajapati16/Leetcode/tree/master/0624-maximum-distance-in-arrays) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Ashuprajapati16/Leetcode/tree/master/0757-set-intersection-size-at-least-two) |
 | [0937-reorder-data-in-log-files](https://github.com/Ashuprajapati16/Leetcode/tree/master/0937-reorder-data-in-log-files) |
@@ -29,12 +31,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Ashuprajapati16/Leetcode/tree/master/0015-3sum) |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/Ashuprajapati16/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ashuprajapati16/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Ashuprajapati16/Leetcode/tree/master/0015-3sum) |
 | [0324-wiggle-sort-ii](https://github.com/Ashuprajapati16/Leetcode/tree/master/0324-wiggle-sort-ii) |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/Ashuprajapati16/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Ashuprajapati16/Leetcode/tree/master/0757-set-intersection-size-at-least-two) |
 | [0937-reorder-data-in-log-files](https://github.com/Ashuprajapati16/Leetcode/tree/master/0937-reorder-data-in-log-files) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ashuprajapati16/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -63,4 +67,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Ashuprajapati16/Leetcode/tree/master/0069-sqrtx) |
+## Stack
+|  |
+| ------- |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/Ashuprajapati16/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/Ashuprajapati16/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 <!---LeetCode Topics End-->
