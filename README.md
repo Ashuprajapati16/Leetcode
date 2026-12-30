@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Ashuprajapati16/Leetcode/tree/master/0015-3sum) |
 | [0041-first-missing-positive](https://github.com/Ashuprajapati16/Leetcode/tree/master/0041-first-missing-positive) |
+| [0075-sort-colors](https://github.com/Ashuprajapati16/Leetcode/tree/master/0075-sort-colors) |
 | [0228-summary-ranges](https://github.com/Ashuprajapati16/Leetcode/tree/master/0228-summary-ranges) |
 | [0324-wiggle-sort-ii](https://github.com/Ashuprajapati16/Leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Ashuprajapati16/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -32,12 +33,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Ashuprajapati16/Leetcode/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/Ashuprajapati16/Leetcode/tree/master/0075-sort-colors) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Ashuprajapati16/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ashuprajapati16/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Ashuprajapati16/Leetcode/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/Ashuprajapati16/Leetcode/tree/master/0075-sort-colors) |
 | [0324-wiggle-sort-ii](https://github.com/Ashuprajapati16/Leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Ashuprajapati16/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Ashuprajapati16/Leetcode/tree/master/0757-set-intersection-size-at-least-two) |
@@ -77,4 +80,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Ashuprajapati16/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Ashuprajapati16/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Ashuprajapati16/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
