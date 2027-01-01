@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/Ashuprajapati16/Leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Ashuprajapati16/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0624-maximum-distance-in-arrays](https://github.com/Ashuprajapati16/Leetcode/tree/master/0624-maximum-distance-in-arrays) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Ashuprajapati16/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Ashuprajapati16/Leetcode/tree/master/0757-set-intersection-size-at-least-two) |
 | [0937-reorder-data-in-log-files](https://github.com/Ashuprajapati16/Leetcode/tree/master/0937-reorder-data-in-log-files) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ashuprajapati16/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Ashuprajapati16/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Ashuprajapati16/Leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Ashuprajapati16/Leetcode/tree/master/0069-sqrtx) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Ashuprajapati16/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ashuprajapati16/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## String
 |  |
